@@ -1,9 +1,9 @@
 # Bevakning av bostadsprojekt
 
-Kontrollerad: 2026-11-24
+Kontrollerad: 2026-12-02
 
 Källor som kunde läsas: 10/10
-Nya länkar sedan föregående kontroll: 1
+Nya länkar sedan föregående kontroll: 0
 Bevarade kandidatlänkar i kön: 157
 
 ## Kategorier
@@ -38,15 +38,15 @@ Manuella beslut bevaras i data/source_link_decisions.csv och räknas inte som ny
 
 ## Nya länkträffar
 
-- Luleå kommun – beslut och pressrum: [Kvarteret Kungsfågeln i Luleå Gymnasieskola stängs efter brand](https://lulea.se/kommun--politik/pressrum/pressrum/2026-11-18-kvarteret-kungsfageln-i-lulea-gymnasieskola-stangs-efter-brand.html)
+Inga nya länkar.
 
 ## Källstatus
 
 - OK: Luleå kommun – pågående detaljplaner (1 matchande länkar)
 - OK: Luleå kommun – mark och exploatering (30 matchande länkar)
-- OK: Luleå kommun – aktuella projekt (34 matchande länkar)
+- OK: Luleå kommun – aktuella projekt (33 matchande länkar)
 - OK: Luleå kommun – Kronandalen (4 matchande länkar)
-- OK: Luleå kommun – beslut och pressrum (1 matchande länkar)
+- OK: Luleå kommun – beslut och pressrum (0 matchande länkar)
 - OK: Lulebo (47 matchande länkar)
 - OK: BD Bygg (0 matchande länkar)
 - OK: Lindbäcks (16 matchande länkar)
