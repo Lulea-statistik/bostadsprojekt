@@ -1,6 +1,6 @@
 # Bevakning av bostadsprojekt
 
-Kontrollerad: 2026-12-02
+Kontrollerad: 2026-12-08
 
 Källor som kunde läsas: 10/10
 Nya länkar sedan föregående kontroll: 0
