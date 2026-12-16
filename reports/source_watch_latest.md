@@ -1,18 +1,18 @@
 # Bevakning av bostadsprojekt
 
-Kontrollerad: 2026-12-08
+Kontrollerad: 2026-12-16
 
 Källor som kunde läsas: 10/10
-Nya länkar sedan föregående kontroll: 0
-Bevarade kandidatlänkar i kön: 157
+Nya länkar sedan föregående kontroll: 2
+Bevarade kandidatlänkar i kön: 159
 
 ## Kategorier
 
 - Känd projektkälla: **4**
 - Översiktssida – sök projektspecifika länkar: **5**
-- Planeringsunderlag – ej verifierat byggprojekt: **71**
+- Planeringsunderlag – ej verifierat byggprojekt: **72**
 - Utanför Luleå / osäker geografi: **25**
-- Övrig länk – ej projektindikation: **42**
+- Övrig länk – ej projektindikation: **43**
 - Granskat – kopplat ProjektID: **6**
 - Granskat – historiskt projekt: **4**
 
@@ -38,19 +38,20 @@ Manuella beslut bevaras i data/source_link_decisions.csv och räknas inte som ny
 
 ## Nya länkträffar
 
-Inga nya länkar.
+- Luleå kommun – aktuella projekt: [Bergnäset - Trolltjärnsvägen](https://lulea.se/samhalle--utveckling/aktuella-projekt/bergnaset---trolltjarnsvagen.html)
+- Galären: [2026-12-09På galärenBostadshyran för 2027 är klarBostadshyran har förhandlats med Hyresgästföreningen och överenskommelsen blev en höjning o](https://galaren.se/nyheter/bostadshyran-for-2027-ar-klar)
 
 ## Källstatus
 
 - OK: Luleå kommun – pågående detaljplaner (1 matchande länkar)
 - OK: Luleå kommun – mark och exploatering (30 matchande länkar)
-- OK: Luleå kommun – aktuella projekt (33 matchande länkar)
+- OK: Luleå kommun – aktuella projekt (34 matchande länkar)
 - OK: Luleå kommun – Kronandalen (4 matchande länkar)
 - OK: Luleå kommun – beslut och pressrum (0 matchande länkar)
 - OK: Lulebo (47 matchande länkar)
 - OK: BD Bygg (0 matchande länkar)
 - OK: Lindbäcks (16 matchande länkar)
-- OK: Galären (5 matchande länkar)
+- OK: Galären (6 matchande länkar)
 - OK: Bonava (18 matchande länkar)
 
 ## Bevaranderegel
